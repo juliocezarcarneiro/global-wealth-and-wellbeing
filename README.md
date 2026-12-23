@@ -1,5 +1,3 @@
-![Global Wealth and Wellbeing](assets/banner.svg)
-
 # Global Wealth and Wellbeing
 
 Interactive dashboards and maps comparing GDP, healthcare spending, income inequality and population density across countries, built from Our World in Data.
