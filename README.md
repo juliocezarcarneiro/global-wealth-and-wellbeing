@@ -65,7 +65,6 @@ global-wealth-and-wellbeing/
 ├── MAPS/
 │   ├── Leaflet/                 # GDP and income-class maps
 │   └── Plotly/                  # GDP & GINI map
-└── assets/                      # banner
 ```
 
 ## Team
