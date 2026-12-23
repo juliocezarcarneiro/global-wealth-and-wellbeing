@@ -2,11 +2,11 @@
 
 # Global Wealth and Wellbeing
 
-**Interactive dashboards and maps comparing GDP, healthcare spending, income inequality and population density across countries, built from Our World in Data.**
+Interactive dashboards and maps comparing GDP, healthcare spending, income inequality and population density across countries, built from Our World in Data.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-1F4E79?style=flat-square&logo=javascript&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-1F4E79?style=flat-square&logo=leaflet&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-1F4E79?style=flat-square&logo=plotly&logoColor=white) ![Python](https://img.shields.io/badge/Python-1F4E79?style=flat-square&logo=python&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-1F4E79?style=flat-square&logo=d3dotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1F4E79?style=flat-square&logo=mongodb&logoColor=white)
+<sub>JavaScript · Leaflet · Plotly · Python · D3.js · MongoDB</sub>
 
-**[Open the Economic Indicators Dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html)**
+[Open the Economic Indicators Dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html)
 
 ---
 
@@ -21,10 +21,10 @@ How are national wealth, public health investment and income distributed around 
 
 ## Approach
 
-1. **Collect** five Our World in Data series: GDP per capita, healthcare spending per capita, GINI index, population density and World Bank income groups.
-2. **Clean and merge** them in Python (pandas), keeping missing values as null instead of guessing.
-3. **Store** the merged data in MongoDB and export it as JSON for the web.
-4. **Visualize** with an interactive dashboard and four maps (D3, Plotly and Leaflet), published on GitHub Pages.
+1. Collect five Our World in Data series: GDP per capita, healthcare spending per capita, GINI index, population density and World Bank income groups.
+2. Clean and merge them in Python (pandas), keeping missing values as null instead of guessing.
+3. Store the merged data in MongoDB and export it as JSON for the web.
+4. Visualize with an interactive dashboard and four maps (D3, Plotly and Leaflet), published on GitHub Pages.
 
 ## Key findings
 
@@ -35,7 +35,7 @@ How are national wealth, public health investment and income distributed around 
 | Highest inequality (GINI) | South Africa | Wealth concentrated in a small minority; legacy of apartheid, high unemployment |
 | High income, low density, low inequality | Canada, United States | GDP and health spending above the world average |
 
-**Limitations:** some countries have incomplete data, some indicators end in 2021, and the project explores patterns without statistical tests of correlation or causality.
+Limitations: some countries have incomplete data, some indicators end in 2021, and the project explores patterns without statistical tests of correlation or causality.
 
 ## Visuals
 
@@ -75,9 +75,9 @@ global-wealth-and-wellbeing/
 Anqa Javed, Humaira Enayetullah, Julio Carneiro, Shahab Eshghifard
 University of Toronto Data Analytics Bootcamp
 
-**Data:** Our World in Data: [GDP per capita](https://ourworldindata.org/grapher/gdp-per-capita-worldbank), [GINI index](https://ourworldindata.org/grapher/economic-inequality-gini-index), [healthcare expenditure](https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita), [population density](https://ourworldindata.org/grapher/population-density), [population](https://ourworldindata.org/grapher/population). Maps use [Leaflet](https://leafletjs.com).
+Data: Our World in Data: [GDP per capita](https://ourworldindata.org/grapher/gdp-per-capita-worldbank), [GINI index](https://ourworldindata.org/grapher/economic-inequality-gini-index), [healthcare expenditure](https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita), [population density](https://ourworldindata.org/grapher/population-density), [population](https://ourworldindata.org/grapher/population). Maps use [Leaflet](https://leafletjs.com).
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)
