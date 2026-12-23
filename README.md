@@ -62,9 +62,9 @@ global-wealth-and-wellbeing/
 ├── Data Cleaning and Storage/   # cleaning notebooks, MongoDB setup, raw and merged data
 ├── Dashboard/                   # main interactive dashboard
 ├── choropleth_map/              # GINI index map
-├── MAPS/
-│   ├── Leaflet/                 # GDP and income-class maps
-│   └── Plotly/                  # GDP & GINI map
+└── MAPS/
+    ├── Leaflet/                 # GDP and income-class maps
+    └── Plotly/                  # GDP & GINI map
 ```
 
 ## Team
