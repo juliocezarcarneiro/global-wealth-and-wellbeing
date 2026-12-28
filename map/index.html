@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global wealth and wellbeing, on one map</title>
+<meta name="description" content="Income per person, health spending, inequality and income group by country, 2000 to 2023, on one map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a href="../Dashboard/index.html">Dashboard</a><a href="https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing">View on GitHub</a></header>
+
+  <h1>Global wealth and wellbeing</h1>
+  <p class="finding" id="finding"></p>
+
+  <div class="controls">
+    <div class="menu" id="menu" role="group" aria-label="What to show"></div>
+    <label class="year"><input type="range" id="year" min="2000" max="2023" value="2023" aria-label="Year"><output id="yearOut">2023</output></label>
+  </div>
+
+  <div class="mapbox"><svg id="map" role="img" aria-label="World map"></svg></div>
+  <div class="legend" id="legend"></div>
+
+  <section class="detail">
+    <div><p class="k" id="dName"></p><p class="big" id="dValue"></p><p class="sub" id="dSub"></p></div>
+    <svg id="trend" role="img" aria-label="Trend"></svg>
+  </section>
+
+  <section class="method">
+    <h2>How to read it</h2>
+    <p id="note"></p>
+    <p>Grey means no figure at all. Some countries are not measured every year, so the map shows the last known value and names its year. Move over a country, or tap it, to see it.</p>
+    <p class="small">Data: Our World in Data, from the World Bank and the World Health Organization. Shapes: Natural Earth. Made by Anqa Javed, Humaira Enayetullah, Julio Carneiro and Shahab Eshghifard, University of Toronto Data Analytics Bootcamp.</p>
+  </section>
+</div>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
